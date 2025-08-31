@@ -1,0 +1,5 @@
+{
+  "name": "Devil's Survival",
+  "description": "A survival-action game interface where the player must survive waves of devils and zombies while collecting points and diamonds to purchase weapons, upgrades, and special abilities.",
+  "requestFramePermissions": []
+}
